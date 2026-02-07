@@ -1,0 +1,7 @@
+{
+  "name": "Sharlima",
+  "description": "A high-end, visual-first social media platform featuring glowing blue heart reactions and AI-enhanced global feeds.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
